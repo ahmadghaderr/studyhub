@@ -1,0 +1,220 @@
+:root {
+  --ink: #1d2b2a;
+  --paper: #f5f8f4;
+  --accent: #2f6f5e;
+  --accent-d: #245647;
+  --sun: #f2b84b;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: "Source Sans 3", system-ui, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+h1,
+h2,
+h3,
+h4,
+.brand {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-weight: 800;
+}
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+#root main {
+  flex: 1;
+}
+.site-nav {
+  background: var(--ink);
+}
+.site-nav .brand {
+  color: var(--sun);
+  font-size: 1.5rem;
+}
+.site-nav .nav-link {
+  color: #dfe8e4;
+}
+.site-nav .nav-link.active,
+.site-nav .nav-link:hover {
+  color: var(--sun);
+}
+.site-nav .navbar-toggler {
+  border-color: #789;
+  background: #dfe8e4;
+}
+.hero {
+  padding: 3rem 0 1rem;
+}
+.hero h1 {
+  font-size: clamp(2.4rem, 7vw, 4.5rem);
+  line-height: 1.05;
+}
+.btn-accent {
+  background: var(--accent);
+  color: #fff;
+  border: 0;
+}
+.btn-accent:hover,
+.btn-accent:focus-visible {
+  background: var(--accent-d);
+  color: #fff;
+}
+.card-tool {
+  display: block;
+  padding: 1.5rem;
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  color: var(--ink);
+  text-decoration: none;
+  transition: transform 0.15s;
+}
+.card-tool:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 5px 5px 0 var(--sun);
+  color: var(--ink);
+}
+.panel {
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  padding: 1.5rem;
+}
+.timer {
+  font-family: "Bricolage Grotesque", sans-serif;
+  font-size: clamp(4rem, 18vw, 7rem);
+  font-weight: 800;
+}
+.progress-bar {
+  background: var(--accent);
+}
+.site-footer {
+  background: var(--ink);
+  color: #cfd8d4;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--sun);
+  outline-offset: 2px;
+}
+
+.contact-page {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(320px, 1.15fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  align-items: center;
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 1rem 0 2rem;
+}
+.contact-intro h1 {
+  font-size: clamp(3.5rem, 8vw, 6.5rem);
+  line-height: 0.95;
+  margin: 0.35rem 0 1.25rem;
+}
+.eyebrow {
+  display: inline-block;
+  color: var(--accent);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.contact-copy {
+  max-width: 490px;
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #52635f;
+}
+.contact-details {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2.25rem;
+}
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+.contact-detail div {
+  display: grid;
+}
+.contact-detail div span {
+  color: #697a76;
+  font-size: 0.85rem;
+}
+.contact-detail strong {
+  font-size: 0.98rem;
+}
+.contact-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  background: var(--sun);
+  font-weight: 800;
+}
+.contact-form-wrap {
+  background: #fff;
+  border: 2px solid var(--ink);
+  border-radius: 10px;
+  box-shadow: 8px 8px 0 var(--sun);
+  padding: clamp(1.25rem, 4vw, 2.25rem);
+}
+.contact-form-wrap .form-label {
+  font-weight: 700;
+}
+.contact-input {
+  min-height: 48px;
+  border: 1.5px solid #9daaa6;
+  border-radius: 6px;
+  padding: 0.75rem 0.9rem;
+}
+.contact-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(47, 111, 94, 0.12);
+}
+textarea.contact-input {
+  resize: vertical;
+}
+.contact-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  width: 100%;
+  min-height: 50px;
+  font-weight: 800;
+}
+.contact-success {
+  border: 0;
+  background: #dff1e8;
+  color: #245647;
+}
+
+@media (max-width: 767.98px) {
+  .contact-page {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+  .contact-intro h1 {
+    font-size: clamp(3.25rem, 18vw, 5rem);
+  }
+  .contact-form-wrap {
+    box-shadow: 5px 5px 0 var(--sun);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card-tool {
+    transition: none;
+  }
+}
+
