@@ -10,15 +10,29 @@ export default function App() {
     <>
       <nav className="navbar navbar-expand-md sticky-top site-nav">
         <div className="container">
-          <Link className="navbar-brand brand" to="/">StudyHub</Link>
-          <button className="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Toggle menu">
+          <Link className="navbar-brand brand" to="/">
+            StudyHub
+          </Link>
+          <button
+            className="navbar-toggler"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+            aria-label="Toggle menu"
+          >
             <span className="navbar-toggler-icon" />
           </button>
           <div className="collapse navbar-collapse" id="menu">
             <ul className="navbar-nav ms-auto gap-md-2">
-              {[["/", "Home"], ["/about", "About"], ["/features", "Features"], ["/contact", "Contact"]].map(([to, label]) => (
+              {[
+                ["/", "Home"],
+                ["/about", "About"],
+                ["/features", "Features"],
+                ["/contact", "Contact"],
+              ].map(([to, label]) => (
                 <li className="nav-item" key={to}>
-                  <NavLink end className="nav-link" to={to}>{label}</NavLink>
+                  <NavLink end className="nav-link" to={to}>
+                    {label}
+                  </NavLink>
                 </li>
               ))}
             </ul>
@@ -32,10 +46,20 @@ export default function App() {
           <Route path="/features" element={<Features />} />
           <Route path="/features/:id" element={<FeatureDetail />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="*" element={<p>Page not found. <Link to="/">Go home</Link></p>} />
+          <Route
+            path="*"
+            element={
+              <p>
+                Page not found. <Link to="/">Go home</Link>
+              </p>
+            }
+          />
         </Routes>
       </main>
-      <footer className="site-footer py-4 text-center">© 2026 StudyHub · CSCI426 Project</footer>
+      <footer className="site-footer py-4 text-center">
+        © 2026 StudyHub · CSCI426 Project
+      </footer>
     </>
   );
 }
+
